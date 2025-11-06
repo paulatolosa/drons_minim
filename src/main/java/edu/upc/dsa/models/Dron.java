@@ -12,6 +12,8 @@ public class Dron {
     boolean disponible;
     boolean almacen;
 
+    public Dron(){}
+
     public Dron(String id, String nombre, String fabricante, String modelo) {
         this.id = id;
         this.nombre = nombre;

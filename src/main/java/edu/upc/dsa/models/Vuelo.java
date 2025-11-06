@@ -14,6 +14,8 @@ public class Vuelo {
     Dron dron;
     Piloto piloto;
 
+    public Vuelo(){}
+
     public Vuelo(String idDron, String idPiloto, String dia, String hora, float duracion, float latIn, float lonIn, float latFin, float lonFin) {
         this.idDron = idDron;
         this.idPiloto = idPiloto;

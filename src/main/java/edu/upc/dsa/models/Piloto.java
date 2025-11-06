@@ -8,6 +8,8 @@ public class Piloto {
     float horasVuelo;
     boolean disponible;
 
+    public Piloto() { }
+
     public Piloto(String id, String nombre, String apellidos) {
         this.id = id;
         this.nombre = nombre;
